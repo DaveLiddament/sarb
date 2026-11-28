@@ -38,3 +38,11 @@ services:
         PHP_VERSION: "8.5-"
     extends:
       service: latest
+  php86:
+    build:
+      args:
+        PHP_VERSION: "8.6-"
+        # No stable Xdebug release supports PHP 8.6 yet.
+        XDEBUG_PACKAGE: "xdebug/xdebug:^3.6@alpha"
+    extends:
+      service: latest
