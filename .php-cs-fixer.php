@@ -12,6 +12,8 @@ $finder = PhpCsFixer\Finder::create()
 $config = new PhpCsFixer\Config();
 return $config
     ->setRiskyAllowed(true)
+    // Allow running on PHP versions newer than PHP CS Fixer officially supports (e.g. PHP 8.6)
+    ->setUnsupportedPhpVersionAllowed(true)
     ->registerCustomFixers(new PhpCsFixerCustomFixers\Fixers())
     ->setRules([
         '@PSR1' => true,

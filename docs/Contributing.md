@@ -22,6 +22,7 @@ Please make sure that the code runs on the following PHP versions:
 - 8.3
 - 8.4
 - 8.5
+- 8.6
 
 
 ### Including new libraries
@@ -68,7 +69,7 @@ No secrets, databases, or background services are needed.
 ## Docker 
 
 A Dockerfile is provided to help with development.
-There is a service for each supported PHP version: `php82`, `php83`, `php84`, `php85`.
+There is a service for each supported PHP version: `php82`, `php83`, `php84`, `php85`, `php86`.
 
 Use `docker compose run --rm <service> <command>` to run a one-off command on a given PHP version.
 
@@ -101,4 +102,5 @@ docker compose run --rm php82 composer ci
 docker compose run --rm php83 composer ci
 docker compose run --rm php84 composer ci
 docker compose run --rm php85 composer ci
+docker compose run --rm php86 composer ci
 ```
